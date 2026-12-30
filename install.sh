@@ -1,4 +1,4 @@
-mkdir -p ~/router-hack-toolkit && cd ~/router-hack-toolkit
+cd ~/install
 
 cat << 'EOF' > install.sh
 #!/usr/bin/env bash
@@ -37,20 +37,4 @@ if [ ! -d "openwrt" ]; then
 fi
 
 echo "=== Setup Complete! ==="
-echo "Tools installed: binwalk, squashfs-tools, mtd-utils, minicom, tftp-hpa, nmap, minidlna, samba, exfat/ntfs tools."
-echo "OpenWrt repo cloned to: ~/router-tools/openwrt"
 EOF
-
-chmod +x install.sh
-
-cat << 'EOF' > README.md
-# Router Hack & Local Media Toolkit
-
-One-shot installer for Ubuntu/Debian to inspect router firmware, communicate over UART/serial, flash via TFTP, read/mount multi-format USB drives, and stream local media over DLNA/SMB.
-
-## Quick Install
-```bash
-git clone [https://github.com/YOUR_USERNAME/router-hack-toolkit.git](https://github.com/YOUR_USERNAME/router-hack-toolkit.git)
-cd router-hack-toolkit
-chmod +x install.sh
-./install.sh
